@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-01",
   "projecoes": {
     "2026": {
       "selic_fim": 13.75,
-      "ipca": 5.15
+      "ipca": 5.17
     },
     "2027": {
       "selic_fim": 13.0,
-      "ipca": 5.12
+      "ipca": 5.19
     },
     "2028": {
-      "selic_fim": 11.0,
+      "selic_fim": 11.25,
       "ipca": 4.0
     },
     "2029": {
-      "selic_fim": 10.5,
+      "selic_fim": 10.75,
       "ipca": 4.0
     },
     "2030": {
       "selic_fim": 10.25,
-      "ipca": 3.95
+      "ipca": 3.92
     }
   }
 }
